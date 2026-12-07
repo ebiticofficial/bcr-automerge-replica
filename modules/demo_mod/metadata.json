@@ -1,0 +1,17 @@
+{
+    "homepage": "https://github.com/ebiticofficial/demo_mod",
+    "maintainers": [
+        {
+            "github": "ebiticofficial",
+            "github_user_id": 366170417,
+            "name": "Replica module maintainer"
+        }
+    ],
+    "repository": [
+        "github:ebiticofficial/demo_mod"
+    ],
+    "versions": [
+        "1.0.0"
+    ],
+    "yanked_versions": {}
+}
