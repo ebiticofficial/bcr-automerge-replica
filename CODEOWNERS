@@ -1,0 +1,3 @@
+# Mirrors BCR: everything except modules/ is owned by the maintainers team (here: the bot account).
+*          @incthryve-netizen
+/modules/
