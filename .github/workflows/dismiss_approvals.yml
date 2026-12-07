@@ -1,0 +1,10 @@
+name: dismiss_approvals
+# Placeholder: the reviewer action waits for runs of this workflow file to finish.
+on:
+  pull_request:
+permissions: {}
+jobs:
+  dismiss_approvals:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "placeholder"
