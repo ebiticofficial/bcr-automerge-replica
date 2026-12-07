@@ -1,0 +1,4 @@
+module(
+    name = "demo_mod",
+    version = "1.0.1",
+)
