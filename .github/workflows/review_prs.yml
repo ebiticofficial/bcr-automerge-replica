@@ -1,0 +1,13 @@
+name: Review BCR Pull Requests (replica)
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  review_prs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run BCR PR Reviewer (same action + SHA as bazelbuild/bazel-central-registry)
+        uses: bazelbuild/continuous-integration/actions/bcr-pr-reviewer@49952d6c5fc8d436875ef4253427fa00e4ca6abb
+        with:
+          token: ${{ secrets.BOT_TOKEN }}
+          action-type: review_prs
